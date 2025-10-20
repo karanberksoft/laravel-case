@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    volumes:
+      - ./:/app
+    environment:
+      - DB_CONNECTION=sqlite
+      - DB_DATABASE=/app/database.sqlite
+    command: php example.php
+
+
